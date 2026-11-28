@@ -6138,6 +6138,12 @@ R('acmmaioneselaranja','Maionese de laranja e alho','portuguesa',[],0,0,0,0,[['�
    óleo dão para dez. As três maioneses são uma família (VARIANTES). */
 R('acmmaionese','Maionese caseira','francesa',[],0,0,0,0,[['Óleo de girassol',15,'ml'],['Gema de ovo de galinha, crua',1.8,'g'],['Mostarda',0.5,'g'],['Limão',1.5,'g'],['Flor de sal',0.2,'g']],['mo']),
 R('acmmaioneselaranjasimples','Maionese de laranja','francesa',[],0,0,0,0,[['Óleo de girassol',15,'ml'],['Gema de ovo de galinha, crua',1.8,'g'],['Mostarda',0.5,'g'],['Laranja',4,'g'],['Limão',0.5,'g'],['Flor de sal',0.2,'g'],['Pimenta preta',0.05,'g']],['mo']),
+R('acmmaionesealho','Maionese de alho','francesa',[],0,0,0,0,[['Óleo de girassol',15,'ml'],['Gema de ovo de galinha, crua',1.8,'g'],['Mostarda',0.5,'g'],['Alho',0.2,'dente'],['Limão',1.5,'g'],['Flor de sal',0.2,'g']],['mo']),
+/* A manteiga de alho de ter no frigorífico, em rolo: um pacote de 125 g
+   amolecido com alho, salsa e limão, cortado em rodelas por cima do bife, do
+   peixe ou do pão. A madeirense, do bolo do caco, é a irmã com coentros e
+   malagueta — as duas são uma família (VARIANTES). */
+R('acmmanteigaalho','Manteiga de alho','francesa',[],0,0,0,0,[['Manteiga',125/8,'g'],['Alho',3/8,'dente'],['Salsa',10/8,'g'],['Limão',5/8,'g'],['Flor de sal',0.2,'g'],['Pimenta preta',0.05,'g']],['mo']),
 /* O pato com laranja à francesa: o molho é um caramelo cortado com vinagre —
    o agridoce que segura a laranja — e reduzido com o sumo, a raspa e um caldo.
    Cá leva vinho do Porto no lugar do licor de laranja. É outro molho que o de
@@ -6174,6 +6180,17 @@ P('acmmaioneselaranjasimples',[['Laranja','Raspa a casca de uma laranja, só a p
  ['Sumo de laranja no fim','O sumo de laranja aos poucos, no fim, e umas gotas de limão: a laranja sozinha é doce de mais para cortar a gordura. Sal e pimenta a acertar. Vai bem com pato, peixe grelhado e espargos.'],
  ['Se cortar','Bate outra gema numa taça limpa e junta-lhe a maionese cortada aos poucos.'],
  ['Ovo cru, quem não deve','A gema não vai ao lume. Ovos muito frescos, ou gema pasteurizada. Na gravidez, nas crianças pequenas e em quem tenha as defesas em baixo, o ovo cru evita-se.']]);
+P('acmmaionesealho',[['Pasta de alho','Pisa os dentes de alho com a flor de sal até ficarem em pasta — com a faca deitada, ou no almofariz. Pedaços de alho cru numa maionese picam e não se espalham.'],
+ ['Tudo à temperatura ambiente','A pasta de alho, a gema e a mostarda numa taça funda, assente num pano húmido para não fugir. Gema fria corta a maionese.'],
+ ['Gota a gota, depois em fio','Bate com a vara e junta o óleo gota a gota até começar a engrossar; depois em fio fino, sem parar de bater.',5],
+ ['Limão a acertar','O sumo de limão aos poucos, e sal a acertar. O alho cru ganha força de um dia para o outro: se for para o dia seguinte, põe menos.'],
+ ['Se cortar','Bate outra gema numa taça limpa e junta-lhe a maionese cortada aos poucos.'],
+ ['Ovo cru, quem não deve','A gema não vai ao lume. Ovos muito frescos, ou gema pasteurizada. Na gravidez, nas crianças pequenas e em quem tenha as defesas em baixo, o ovo cru evita-se.']]);
+P('acmmanteigaalho',[['Amolecer a manteiga','A manteiga fora do frigorífico até ceder ao dedo, sem derreter. Derretida não volta a ficar cremosa e o rolo sai granulado.',30],
+ ['Alho e salsa','Alho ralado ou pisado em pasta, salsa picada muito fina e umas gotas de limão. Para um alho mais suave, assa os dentes com casca e espreme-os.'],
+ ['Envolver','Junta tudo à manteiga com um garfo, com a flor de sal e a pimenta, até ficar homogénea.'],
+ ['Rolo no frio','Põe a manteiga sobre película aderente, enrola num cilindro, aperta as pontas e leva ao frigorífico até firmar. Dura uma semana no frigorífico e três meses no congelador, e corta-se em rodelas ainda congelada.',60],
+ ['Usar','Uma rodela por cima do bife ou do peixe acabados de sair do lume, a derreter à mesa; ou barrada no pão e ao forno para pão de alho.']]);
 P('acmlaranjaporto',[['Caramelo seco','Açúcar num tacho pequeno em lume médio, sem mexer, até ficar cor de âmbar.',4],
  ['Cortar com vinagre','Vinagre de uma vez — afasta a cara, que salta — e mexe até o caramelo se dissolver. É este agridoce que segura a laranja.'],
  ['Laranja, Porto e caldo','Raspa de meia laranja, só a parte cor de laranja, o sumo, o vinho do Porto e o caldo. Deixa reduzir a metade, até cobrir as costas da colher.',8],
@@ -13760,7 +13777,7 @@ const KEY='familiaFitV1', APPID='familia-fit', FORMATO=1;
 /* A versão desta app. Sobe a cada publicação, junto com o versao.json — é
    por ela que o telemóvel e o computador sabem se há uma mais recente, e que
    os dois aparelhos emparelhados sabem em que versão está o outro. */
-const VERSAO_APP='2026.11.28.2';
+const VERSAO_APP='2026.11.28.3';
 /* o estado das atualizações vive cá em cima: o primeiro desenho da app
    (que já pinta a roda dentada) corre antes do módulo das atualizações */
 var _upd={estado:'', disponivel:'', notas:'', erro:'', pronta:'', programa:null, precisaPrograma:false};
@@ -18583,6 +18600,8 @@ const ORIGEM_RECEITA={
   bochechasestufadas:{p:6, fonte:'Terapia no Fogo, de Paulo Oliveira', porque:'Leva 1,5 kg de bochechas e uma garrafa de vinho: seis pratos de 250 g.'},
   acrforno:{p:6, fonte:'Terapia no Fogo, de Paulo Oliveira', porque:'São 400 g de arroz, para as seis doses das bochechas.'},
   acmmaionese:{p:10, fonte:'uma gema', porque:'Uma gema e 150 ml de óleo dão perto de 170 g de maionese: dez colheres de sopa bem cheias.'},
+  acmmaionesealho:{p:10, fonte:'uma gema', porque:'Uma gema e 150 ml de óleo dão perto de 170 g de maionese: dez colheres de sopa bem cheias.'},
+  acmmanteigaalho:{p:8, fonte:'um pacote de 125 g', porque:'Um pacote de manteiga de 125 g dá oito rodelas de cerca de 16 g.'},
   acmmaioneselaranjasimples:{p:10, fonte:'uma gema', porque:'Uma gema e 150 ml de óleo dão perto de 170 g de maionese: dez colheres de sopa bem cheias.'},
   chocosetubalense:{p:4, fonte:'Terapia no Fogo, de Paulo Oliveira', porque:'Leva 1 kg de choco limpo: quatro pratos de 250 g.'}
 };
@@ -23492,7 +23511,8 @@ const VARIANTES=[
      e só depois «de qual». O genovês, o calabrese e o siciliano partilham o
      gesto — pisar, não cozinhar — e trocam a despensa. */
   /* As maioneses: a mesma emulsão, e a pergunta é «com quê?». */
-  {k:'maioneses', n:'Maioneses',   ids:['acmmaionese','acmmaioneselaranjasimples','acmmaioneselaranja']},
+  {k:'maioneses', n:'Maioneses',   ids:['acmmaionese','acmmaionesealho','acmmaioneselaranjasimples','acmmaioneselaranja']},
+  {k:'manteigasalho', n:'Manteiga de alho', ids:['acmmanteigaalho','acmantalho']},
   {k:'pestos',   n:'Pestos',       ids:['acmpesto','acmpestocalabrese','acmpestosiciliano','acmpestopistacio']},
   /* Os gratinados são o mesmo gesto — cozer al dente, secar, cobrir, forno —
      e o que muda é o que vai por cima. Duas famílias e não uma, porque a
@@ -30857,7 +30877,7 @@ const EVITAR_SINAL={
           /* a maionese de laranja leva a gema crua, e o magret serve-se
              rosado — carne mal cozinhada, na mesma lista da DGS */
           'acmmaioneselaranja','magretpato','arrozpatomagret',
-          'acmmaionese','acmmaioneselaranjasimples']},
+          'acmmaionese','acmmaioneselaranjasimples','acmmaionesealho']},
   'Leite e queijos não pasteurizados; queijos de pasta mole com bolor':
     /* A frase que a app mostra ao lado nomeia «queijo de cabra curado com
        casca» e a expressão não o conhecia — nem conhecia um único queijo de

@@ -1,12 +1,12 @@
 {
  "app": "familia-fit",
- "versao": "2026.11.28.2",
+ "versao": "2026.11.28.3",
  "programa": "2026.11.28",
  "etiqueta": "v2026.11.28",
  "programaMinimo": "2026.11.28",
- "notas": "Maionese caseira e a variante de laranja, juntas no mesmo cartão com a maionese de laranja e alho.",
+ "notas": "Maionese de alho, como variante da maionese, e manteiga de alho em rolo.",
  "ficheiros": {
-  "index.html": "984f5b94d5c6ac15208834b4d044c230b03697b92d16ad7004b6604916459962",
+  "index.html": "6d24073a542a7fbc11804e115b214ae7e439b4459b47fcf57978f0164ed6cb76",
   "manifest.webmanifest": "aa1ea9ccf150e3b58aaafcd65061d32aa2fde48097562f28f3d6f23967ed1964",
   "sw.js": "94db5da06eb2f685583bcb62a1a4571b138ccdcdc49b834073b00bc6531c1663",
   "icon.svg": "a819034a6c247544bc430ba3884972b40486300ab04a1e1edd73d2dca9e5192e",
