@@ -1,12 +1,12 @@
 {
  "app": "familia-fit",
- "versao": "2026.11.28",
+ "versao": "2026.11.28.1",
  "programa": "2026.11.28",
  "etiqueta": "v2026.11.28",
  "programaMinimo": "2026.11.28",
- "notas": "Atualizações automáticas, sem reinstalar.",
+ "notas": "Sete receitas novas: arroz de pato com magret e laranja, magret de pato com laranja, bochechas de porco estufadas com arroz de forno, choco frito à setubalense e arroz de enchidos.",
  "ficheiros": {
-  "index.html": "4b23b221698ce5f52d515b9c8458eab03e4ff443f76ae6e4de3d5347af890da6",
+  "index.html": "8516d8ca559de6a67d3a63b10935249450f9daeeb177e7e65f37462209b666c6",
   "manifest.webmanifest": "aa1ea9ccf150e3b58aaafcd65061d32aa2fde48097562f28f3d6f23967ed1964",
   "sw.js": "94db5da06eb2f685583bcb62a1a4571b138ccdcdc49b834073b00bc6531c1663",
   "icon.svg": "a819034a6c247544bc430ba3884972b40486300ab04a1e1edd73d2dca9e5192e",
