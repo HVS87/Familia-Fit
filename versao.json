@@ -1,12 +1,12 @@
 {
  "app": "familia-fit",
- "versao": "2026.11.28.1",
+ "versao": "2026.11.28.2",
  "programa": "2026.11.28",
  "etiqueta": "v2026.11.28",
  "programaMinimo": "2026.11.28",
- "notas": "Sete receitas novas: arroz de pato com magret e laranja, magret de pato com laranja, bochechas de porco estufadas com arroz de forno, choco frito à setubalense e arroz de enchidos.",
+ "notas": "Maionese caseira e a variante de laranja, juntas no mesmo cartão com a maionese de laranja e alho.",
  "ficheiros": {
-  "index.html": "8516d8ca559de6a67d3a63b10935249450f9daeeb177e7e65f37462209b666c6",
+  "index.html": "984f5b94d5c6ac15208834b4d044c230b03697b92d16ad7004b6604916459962",
   "manifest.webmanifest": "aa1ea9ccf150e3b58aaafcd65061d32aa2fde48097562f28f3d6f23967ed1964",
   "sw.js": "94db5da06eb2f685583bcb62a1a4571b138ccdcdc49b834073b00bc6531c1663",
   "icon.svg": "a819034a6c247544bc430ba3884972b40486300ab04a1e1edd73d2dca9e5192e",

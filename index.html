@@ -6133,6 +6133,11 @@ R('acmacfumado','Mac and cheese fumado na churrasqueira','americana',[],0,0,0,0,
    que ele bebe; o que sobra no prato e na frigideira não se come. */
 R('arrozpatomagret','Arroz de pato com magret e laranja','portuguesa',[],0,0,0,0,[['Peito de pato',150,'g'],['Pato com pele, cru',60,'g'],['Arroz carolino',75,'g'],['Chouriço',37.5,'g'],['Toucinho fumado',20,'g'],['Chalota',0.5,'un'],['Alho',0.75,'dente'],['Cenoura',20,'g'],['Cebola',0.25,'un'],['Vinho do Porto',25,'ml'],['Vinho branco',15,'ml'],['Laranja',0.25,'un'],['Coentros',4,'g'],['Salsa',2,'g'],['Tomilho fresco',0.5,'g'],['Louro',0.5,'g'],['Azeite',5,'ml'],['Flor de sal',1,'g'],['Pimenta preta',0.3,'g']],['a','j'],0,['pp']),
 R('acmmaioneselaranja','Maionese de laranja e alho','portuguesa',[],0,0,0,0,[['Óleo de girassol',25,'ml'],['Gema de ovo de galinha, crua',4.5,'g'],['Alho',0.25,'dente'],['Laranja',5,'g'],['Vinagre de vinho',2,'ml'],['Limão',3,'g'],['Salsa',1,'g'],['Coentros',1,'g'],['Flor de sal',0.3,'g'],['Pimenta preta',0.1,'g']],['mo']),
+/* A maionese da casa, e a de laranja, que é a mesma emulsão com a laranja no
+   lugar do limão. A dose é uma colher de sopa bem cheia: uma gema e 150 ml de
+   óleo dão para dez. As três maioneses são uma família (VARIANTES). */
+R('acmmaionese','Maionese caseira','francesa',[],0,0,0,0,[['Óleo de girassol',15,'ml'],['Gema de ovo de galinha, crua',1.8,'g'],['Mostarda',0.5,'g'],['Limão',1.5,'g'],['Flor de sal',0.2,'g']],['mo']),
+R('acmmaioneselaranjasimples','Maionese de laranja','francesa',[],0,0,0,0,[['Óleo de girassol',15,'ml'],['Gema de ovo de galinha, crua',1.8,'g'],['Mostarda',0.5,'g'],['Laranja',4,'g'],['Limão',0.5,'g'],['Flor de sal',0.2,'g'],['Pimenta preta',0.05,'g']],['mo']),
 /* O pato com laranja à francesa: o molho é um caramelo cortado com vinagre —
    o agridoce que segura a laranja — e reduzido com o sumo, a raspa e um caldo.
    Cá leva vinho do Porto no lugar do licor de laranja. É outro molho que o de
@@ -6156,6 +6161,18 @@ P('arrozpatomagret',[['Desmanchar o pato','Tira os dois peitos inteiros, com a p
 P('acmmaioneselaranja',[['Base','Numa taça, a gema, o alho ralado, a raspa de laranja, sal, pimenta e umas gotas de vinagre e de limão. Tudo à temperatura ambiente: gema fria corta a maionese.'],
  ['Óleo em fio','Bate com a vara a juntar o óleo primeiro gota a gota e depois em fio, até ficar espessa. Se cortar, bate outra gema e junta-lhe a maionese cortada aos poucos.',5],
  ['Ervas','Salsa e coentros picados, e acerta de limão. Guarda no frigorífico e come-se no dia.'],
+ ['Ovo cru, quem não deve','A gema não vai ao lume. Ovos muito frescos, ou gema pasteurizada. Na gravidez, nas crianças pequenas e em quem tenha as defesas em baixo, o ovo cru evita-se.']]);
+P('acmmaionese',[['Tudo à temperatura ambiente','Gema, mostarda e uma pitada de sal numa taça funda, assente num pano húmido para não fugir. Ovo e óleo à mesma temperatura: gema saída do frigorífico corta a maionese.'],
+ ['Gota a gota, depois em fio','Bate com a vara e junta o óleo primeiro gota a gota. Quando começar a engrossar e a ficar opaca, o óleo pode passar a fio fino, sem parar de bater.',5],
+ ['Limão a acertar','O sumo de limão aos poucos: aclara, dá acidez e deixa-a mais mole. Acerta de sal no fim.'],
+ ['Se cortar','Se ficar líquida e oleosa, bate outra gema numa taça limpa e junta-lhe a maionese cortada aos poucos, como se fosse o óleo.'],
+ ['Guardar','Num frasco fechado, no frigorífico, e gasta-se em dois dias.'],
+ ['Ovo cru, quem não deve','A gema não vai ao lume. Ovos muito frescos, ou gema pasteurizada. Na gravidez, nas crianças pequenas e em quem tenha as defesas em baixo, o ovo cru evita-se.']]);
+P('acmmaioneselaranjasimples',[['Laranja','Raspa a casca de uma laranja, só a parte cor de laranja — o branco amarga —, e espreme duas colheres de sopa de sumo.'],
+ ['Tudo à temperatura ambiente','Gema, mostarda, a raspa e uma pitada de sal numa taça funda, assente num pano húmido. Gema fria corta a maionese.'],
+ ['Gota a gota, depois em fio','Bate com a vara e junta o óleo gota a gota até começar a engrossar; depois em fio fino, sem parar de bater.',5],
+ ['Sumo de laranja no fim','O sumo de laranja aos poucos, no fim, e umas gotas de limão: a laranja sozinha é doce de mais para cortar a gordura. Sal e pimenta a acertar. Vai bem com pato, peixe grelhado e espargos.'],
+ ['Se cortar','Bate outra gema numa taça limpa e junta-lhe a maionese cortada aos poucos.'],
  ['Ovo cru, quem não deve','A gema não vai ao lume. Ovos muito frescos, ou gema pasteurizada. Na gravidez, nas crianças pequenas e em quem tenha as defesas em baixo, o ovo cru evita-se.']]);
 P('acmlaranjaporto',[['Caramelo seco','Açúcar num tacho pequeno em lume médio, sem mexer, até ficar cor de âmbar.',4],
  ['Cortar com vinagre','Vinagre de uma vez — afasta a cara, que salta — e mexe até o caramelo se dissolver. É este agridoce que segura a laranja.'],
@@ -13743,7 +13760,7 @@ const KEY='familiaFitV1', APPID='familia-fit', FORMATO=1;
 /* A versão desta app. Sobe a cada publicação, junto com o versao.json — é
    por ela que o telemóvel e o computador sabem se há uma mais recente, e que
    os dois aparelhos emparelhados sabem em que versão está o outro. */
-const VERSAO_APP='2026.11.28.1';
+const VERSAO_APP='2026.11.28.2';
 /* o estado das atualizações vive cá em cima: o primeiro desenho da app
    (que já pinta a roda dentada) corre antes do módulo das atualizações */
 var _upd={estado:'', disponivel:'', notas:'', erro:'', pronta:'', programa:null, precisaPrograma:false};
@@ -18565,6 +18582,8 @@ const ORIGEM_RECEITA={
   acmmaioneselaranja:{p:4, fonte:'Terapia no Fogo, de Paulo Oliveira', porque:'Uma gema e 100 ml de óleo, para o arroz de pato de quatro pessoas.'},
   bochechasestufadas:{p:6, fonte:'Terapia no Fogo, de Paulo Oliveira', porque:'Leva 1,5 kg de bochechas e uma garrafa de vinho: seis pratos de 250 g.'},
   acrforno:{p:6, fonte:'Terapia no Fogo, de Paulo Oliveira', porque:'São 400 g de arroz, para as seis doses das bochechas.'},
+  acmmaionese:{p:10, fonte:'uma gema', porque:'Uma gema e 150 ml de óleo dão perto de 170 g de maionese: dez colheres de sopa bem cheias.'},
+  acmmaioneselaranjasimples:{p:10, fonte:'uma gema', porque:'Uma gema e 150 ml de óleo dão perto de 170 g de maionese: dez colheres de sopa bem cheias.'},
   chocosetubalense:{p:4, fonte:'Terapia no Fogo, de Paulo Oliveira', porque:'Leva 1 kg de choco limpo: quatro pratos de 250 g.'}
 };
 function pontuaMesa(r,N){
@@ -23472,6 +23491,8 @@ const VARIANTES=[
   /* Os pestos são uma família como as açordas: a pergunta é «hoje há pesto?»
      e só depois «de qual». O genovês, o calabrese e o siciliano partilham o
      gesto — pisar, não cozinhar — e trocam a despensa. */
+  /* As maioneses: a mesma emulsão, e a pergunta é «com quê?». */
+  {k:'maioneses', n:'Maioneses',   ids:['acmmaionese','acmmaioneselaranjasimples','acmmaioneselaranja']},
   {k:'pestos',   n:'Pestos',       ids:['acmpesto','acmpestocalabrese','acmpestosiciliano','acmpestopistacio']},
   /* Os gratinados são o mesmo gesto — cozer al dente, secar, cobrir, forno —
      e o que muda é o que vai por cima. Duas famílias e não uma, porque a
@@ -30835,7 +30856,8 @@ const EVITAR_SINAL={
           'ketocarbonara','acmholandes',
           /* a maionese de laranja leva a gema crua, e o magret serve-se
              rosado — carne mal cozinhada, na mesma lista da DGS */
-          'acmmaioneselaranja','magretpato','arrozpatomagret']},
+          'acmmaioneselaranja','magretpato','arrozpatomagret',
+          'acmmaionese','acmmaioneselaranjasimples']},
   'Leite e queijos não pasteurizados; queijos de pasta mole com bolor':
     /* A frase que a app mostra ao lado nomeia «queijo de cabra curado com
        casca» e a expressão não o conhecia — nem conhecia um único queijo de
